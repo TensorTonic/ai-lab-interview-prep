@@ -30,7 +30,7 @@ Practice questions for this round are listed below. Give yourself 90 minutes for
 
 A strong attempt picks data structures at level one that leave room for change, because a design that does not extend makes the later levels slow. Speed matters more than code quality on this test.
 
-Free practice for this round is the [Python Data Structures Sprint](https://www.tensortonic.com/assessments/ds-python-data-structures-sprint), which trains the standard library speed that the assessment needs.
+The [Python Data Structures Sprint](https://www.tensortonic.com/assessments/ds-python-data-structures-sprint) is a different kind of test, a timed 60-minute set of array, set, list and two-pointer problems. It does not have the four-level format, but it keeps your Python fast under a clock.
 
 ## What does the Anthropic live coding round ask?
 
@@ -46,10 +46,10 @@ Be ready to explain why threads still help for network-bound work despite the GI
 
 The role-specific rounds differ by track, and the table below lists what each one centers on.
 
-| Role | Technical rounds | Free practice |
+| Role | Technical rounds | Free reading and practice |
 | --- | --- | --- |
 | Research Engineer | Short notebook rounds built around language models, such as attention written by hand | [Implement Causal Masking for Attention](https://www.tensortonic.com/problems/causal-masking), [Decode Attention with a KV Cache](https://www.tensortonic.com/problems/cs336-l10-kv-cache-decode-step), [Attention in LLMs](https://www.tensortonic.com/llm-internals/attention-mechanism) |
-| Performance Engineer | A two-hour take-home that has you optimize a kernel on a simulated machine, scored in cycles | [Plan KV-Cache Capacity](https://www.tensortonic.com/problems/cs336-l10-kv-cache-capacity-planner), [FlashAttention Explained](https://www.tensortonic.com/llm-internals/flash-attention) |
+| Performance Engineer | A two-hour take-home that has you optimize a kernel on a simulated machine, scored in cycles | [Measure Kernel Timeline Utilization](https://www.tensortonic.com/problems/cs336-l18-kernel-timeline-utilization) and [GPU Occupancy Calculator](https://www.tensortonic.com/problems/cs336-l05-gpu-occupancy-calculator) for intuition about where GPU time goes, and [FlashAttention Explained](https://www.tensortonic.com/llm-internals/flash-attention) |
 | Applied AI Engineer | A 55-minute prompt engineering assessment with four problems, then interviews on an LLM system you shipped | [Build RAG From Scratch](https://www.tensortonic.com/projects/rag-from-scratch), [Build an MCP Server From Scratch](https://www.tensortonic.com/projects/mcp-server-from-scratch) |
 | Software Engineer | The same coding assessment and live coding round, with an infrastructure-heavy design round | [Scale and latency estimates](https://www.tensortonic.com/ml-design/scale-and-latency) |
 

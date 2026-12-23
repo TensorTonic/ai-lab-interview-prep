@@ -28,7 +28,7 @@ The OpenAI practical coding screen asks you to build something that grows in lev
 2. Build an autocomplete index that stores words with counts and returns the most frequent words for a prefix. Then let a count change or a word be removed while the results stay correct. Then return words that are one typo away from the prefix.
 3. Build a package installer that installs a package after everything it depends on, in a valid order. Then refuse an install that would create a circular dependency. Then add an uninstall that removes a dependency only when nothing else needs it.
 
-Free practice for this round is the [Python Data Structures Sprint](https://www.tensortonic.com/assessments/ds-python-data-structures-sprint).
+The [Python Data Structures Sprint](https://www.tensortonic.com/assessments/ds-python-data-structures-sprint) is a different kind of test, a timed 60-minute set of array, set, list and two-pointer problems. It does not have the growing-levels format, but it keeps your Python fast under a clock.
 
 ## What does the OpenAI ML coding round ask?
 
@@ -39,7 +39,7 @@ The OpenAI ML coding round asks you to implement or fix model code in NumPy or P
 3. Write a learning rate schedule with a linear warmup and a linear decay, and plot the rate over the full run.
 4. Write grouped-query attention, where several query heads share one key and value head, and explain what it saves at inference time.
 
-Free problems that match these are [Implement Causal Masking for Attention](https://www.tensortonic.com/problems/causal-masking), [Gradient Accumulation Equivalence](https://www.tensortonic.com/problems/cs336-l02-gradient-accumulation-step), [Warmup + Linear Decay LR Schedule](https://www.tensortonic.com/problems/warmup-decay-lr) and [Causal Grouped-Query Attention](https://www.tensortonic.com/problems/cs336-l03-causal-grouped-query-attention).
+Free problems on the same ideas are [Implement Causal Masking for Attention](https://www.tensortonic.com/problems/causal-masking), [Gradient Accumulation Equivalence](https://www.tensortonic.com/problems/cs336-l02-gradient-accumulation-step), [Warmup + Linear Decay LR Schedule](https://www.tensortonic.com/problems/warmup-decay-lr) and [Causal Grouped-Query Attention](https://www.tensortonic.com/problems/cs336-l03-causal-grouped-query-attention).
 
 ## What does the OpenAI PyTorch debugging round ask?
 
@@ -50,7 +50,7 @@ The OpenAI PyTorch debugging round gives you a training run or a model that prod
 3. Validation accuracy is much higher than test accuracy on data from the same source. Explain how you would look for leakage.
 4. A model gives different outputs for the same input in evaluation. Name the usual causes and how you would confirm each one.
 
-Free practice is [Gradient Clipping (Global Norm)](https://www.tensortonic.com/problems/gradient-clipping) and the guide on [why a training loss is not decreasing](https://www.tensortonic.com/guides/training-loss-not-decreasing).
+The best free reading for this round is the guide on [why a training loss is not decreasing](https://www.tensortonic.com/guides/training-loss-not-decreasing), which starts from the shape of the loss curve and gives the likely causes and a first check for each.
 
 ## What does the OpenAI applied statistics round ask?
 
@@ -83,7 +83,7 @@ The OpenAI customer solution design round gives you a customer problem and expec
 2. A travel company wants a voice assistant that rebooks customers after a cancelled flight. Compare a fully automated flow with one that hands off to a person on cost, risk and customer wait time.
 3. Three months after launch, a customer says usage of the assistant has dropped by half. Explain what you would look at first and who you would talk to.
 
-Free practice is the [ML System Design Interview Framework](https://www.tensortonic.com/ml-design/interview-framework), the [LLM serving lesson](https://www.tensortonic.com/ml-design/llm-serving) and the lesson on [evaluating generated answers](https://www.tensortonic.com/ml-design/generative-evaluation).
+Free reading is the [ML System Design Interview Framework](https://www.tensortonic.com/ml-design/interview-framework), the [LLM serving lesson](https://www.tensortonic.com/ml-design/llm-serving) and the lesson on [evaluating generated answers](https://www.tensortonic.com/ml-design/generative-evaluation).
 
 ## What behavioral and values questions does OpenAI ask?
 
