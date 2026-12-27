@@ -30,7 +30,7 @@ Practice questions for this round are listed below. Give yourself 90 minutes for
 
 A strong attempt picks data structures at level one that leave room for change, because a design that does not extend makes the later levels slow. Speed matters more than code quality on this test.
 
-The [Python Data Structures Sprint](https://www.tensortonic.com/assessments/ds-python-data-structures-sprint) is a different kind of test, a timed 60-minute set of array, set, list and two-pointer problems. It does not have the four-level format, but it keeps your Python fast under a clock.
+The [Python Data Structures Sprint](https://www.tensortonic.com/assessments/ds-python-data-structures-sprint?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) is a different kind of test, a timed 60-minute set of array, set, list and two-pointer problems. It does not have the four-level format, but it keeps your Python fast under a clock.
 
 ## What does the Anthropic live coding round ask?
 
@@ -48,10 +48,10 @@ The role-specific rounds differ by track, and the table below lists what each on
 
 | Role | Technical rounds | Free reading and practice |
 | --- | --- | --- |
-| Research Engineer | Short notebook rounds built around language models, such as attention written by hand | [Implement Causal Masking for Attention](https://www.tensortonic.com/problems/causal-masking), [Decode Attention with a KV Cache](https://www.tensortonic.com/problems/cs336-l10-kv-cache-decode-step), [Attention in LLMs](https://www.tensortonic.com/llm-internals/attention-mechanism) |
-| Performance Engineer | A two-hour take-home that has you optimize a kernel on a simulated machine, scored in cycles | [Measure Kernel Timeline Utilization](https://www.tensortonic.com/problems/cs336-l18-kernel-timeline-utilization) and [GPU Occupancy Calculator](https://www.tensortonic.com/problems/cs336-l05-gpu-occupancy-calculator) for intuition about where GPU time goes, and [FlashAttention Explained](https://www.tensortonic.com/llm-internals/flash-attention) |
-| Applied AI Engineer | A 55-minute prompt engineering assessment with four problems, then interviews on an LLM system you shipped | [Build RAG From Scratch](https://www.tensortonic.com/projects/rag-from-scratch), [Build an MCP Server From Scratch](https://www.tensortonic.com/projects/mcp-server-from-scratch) |
-| Software Engineer | The same coding assessment and live coding round, with an infrastructure-heavy design round | [Scale and latency estimates](https://www.tensortonic.com/ml-design/scale-and-latency) |
+| Research Engineer | Short notebook rounds built around language models, such as attention written by hand | [Implement Causal Masking for Attention](https://www.tensortonic.com/problems/causal-masking?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Decode Attention with a KV Cache](https://www.tensortonic.com/problems/cs336-l10-kv-cache-decode-step?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Attention in LLMs](https://www.tensortonic.com/llm-internals/attention-mechanism?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) |
+| Performance Engineer | A two-hour take-home that has you optimize a kernel on a simulated machine, scored in cycles | [Measure Kernel Timeline Utilization](https://www.tensortonic.com/problems/cs336-l18-kernel-timeline-utilization?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) and [GPU Occupancy Calculator](https://www.tensortonic.com/problems/cs336-l05-gpu-occupancy-calculator?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) for intuition about where GPU time goes, and [FlashAttention Explained](https://www.tensortonic.com/llm-internals/flash-attention?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) |
+| Applied AI Engineer | A 55-minute prompt engineering assessment with four problems, then interviews on an LLM system you shipped | [Build RAG From Scratch](https://www.tensortonic.com/projects/rag-from-scratch?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Build an MCP Server From Scratch](https://www.tensortonic.com/projects/mcp-server-from-scratch?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) |
+| Software Engineer | The same coding assessment and live coding round, with an infrastructure-heavy design round | [Scale and latency estimates](https://www.tensortonic.com/ml-design/scale-and-latency?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) |
 
 Practice questions for the Research Engineer notebook rounds are listed below.
 
@@ -73,7 +73,7 @@ The Anthropic onsite usually includes more coding, a system design round and a p
 2. Design a logging pipeline that records one billion model requests and responses a day for audit, where some fields must be redacted before anyone can read them.
 3. Present one project where you made the key decisions. Expect follow-ups three or four levels deep on scale, latency, cost and how you got other teams to agree.
 
-Start every design answer with rough numbers and pick the simplest design that meets them, because over-engineering can lead to a rejection. The [ML System Design Interview Framework](https://www.tensortonic.com/ml-design/interview-framework) and the [LLM serving lesson](https://www.tensortonic.com/ml-design/llm-serving) cover the structure, and the guide on [how to explain an ML project in an interview](https://www.tensortonic.com/guides/explain-ml-project-in-interview) covers the presentation.
+Start every design answer with rough numbers and pick the simplest design that meets them, because over-engineering can lead to a rejection. The [ML System Design Interview Framework](https://www.tensortonic.com/ml-design/interview-framework?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) and the [LLM serving lesson](https://www.tensortonic.com/ml-design/llm-serving?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) cover the structure, and the guide on [how to explain an ML project in an interview](https://www.tensortonic.com/guides/explain-ml-project-in-interview?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) covers the presentation.
 
 ## What does the Anthropic values round ask?
 
@@ -102,4 +102,4 @@ Six weeks is enough for most candidates, and the plan below puts the shared roun
 
 ## Where can you read more?
 
-The full guide is [How to prepare for an Anthropic interview](https://www.tensortonic.com/guides/anthropic-interview-process). Role guides cover the [Research Engineer](https://www.tensortonic.com/guides/anthropic-research-engineer-interview), [Performance Engineer](https://www.tensortonic.com/guides/anthropic-performance-engineer-interview) and [Applied AI Engineer](https://www.tensortonic.com/guides/anthropic-applied-ai-engineer-interview) loops round by round.
+The full guide is [How to prepare for an Anthropic interview](https://www.tensortonic.com/guides/anthropic-interview-process?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep). Role guides cover the [Research Engineer](https://www.tensortonic.com/guides/anthropic-research-engineer-interview?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Performance Engineer](https://www.tensortonic.com/guides/anthropic-performance-engineer-interview?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) and [Applied AI Engineer](https://www.tensortonic.com/guides/anthropic-applied-ai-engineer-interview?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) loops round by round.

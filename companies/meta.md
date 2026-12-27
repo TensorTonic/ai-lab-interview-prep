@@ -25,7 +25,7 @@ The Meta coding rounds usually ask two algorithm problems in 45 minutes, so you 
 3. A set of folders is stored as a tree. Print the folders in the order a file browser shows them, indented by depth. Then replace every folder that has more than five children with one line that shows a count.
 4. Given one number for each day, return for every day the product of all the other days without using division. Then handle days whose number is zero.
 
-Free problems that use the same techniques are [Trace a Reachable Expression Graph](https://www.tensortonic.com/problems/autograd-l02-trace-reachable-graph) for graph traversal, [Find Reusable Prefixes in a KV Trie](https://www.tensortonic.com/problems/cs336-l18-kv-prefix-trie) for tries, [Top-K Recommendations](https://www.tensortonic.com/problems/top-k-recommendations) for ordering by a score and [Point-in-Time Feature Join](https://www.tensortonic.com/problems/point-in-time-feature-join) for lookups by timestamp. The [Python Data Structures Sprint](https://www.tensortonic.com/assessments/ds-python-data-structures-sprint) is a timed warm-up.
+Free problems that use the same techniques are [Trace a Reachable Expression Graph](https://www.tensortonic.com/problems/autograd-l02-trace-reachable-graph?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) for graph traversal, [Find Reusable Prefixes in a KV Trie](https://www.tensortonic.com/problems/cs336-l18-kv-prefix-trie?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) for tries, [Top-K Recommendations](https://www.tensortonic.com/problems/top-k-recommendations?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) for ordering by a score and [Point-in-Time Feature Join](https://www.tensortonic.com/problems/point-in-time-feature-join?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) for lookups by timestamp. The [Python Data Structures Sprint](https://www.tensortonic.com/assessments/ds-python-data-structures-sprint?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) is a timed warm-up.
 
 ## What does the Meta AI-assisted coding round ask?
 
@@ -34,7 +34,7 @@ The Meta AI-assisted coding round gives you an existing codebase and an assistan
 1. Take an open-source project you have never read, with a few hundred lines of code. In 45 minutes, add one small feature and a test for it with an assistant, and write down each suggestion you rejected and why.
 2. The assistant returns a solution that passes every test you were given and is far too slow on large input. Explain how you would notice, and what you would ask for next.
 
-The guide on [AI-assisted coding interviews](https://www.tensortonic.com/guides/ai-assisted-coding-interview) covers how to structure the session.
+The guide on [AI-assisted coding interviews](https://www.tensortonic.com/guides/ai-assisted-coding-interview?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) covers how to structure the session.
 
 ## What does the Meta ML system design round ask?
 
@@ -47,11 +47,11 @@ The Meta ML system design round asks for a full ML system in 45 minutes, and mos
 
 | Topic | Read | Practice |
 | --- | --- | --- |
-| Framing the problem | [ML System Design Interview Framework](https://www.tensortonic.com/ml-design/interview-framework), [Labels](https://www.tensortonic.com/ml-design/labels) | |
-| Retrieval and ranking | [Retrieval and ranking pipelines](https://www.tensortonic.com/ml-design/retrieval-ranking), [Embeddings](https://www.tensortonic.com/ml-design/embeddings) | [Implement Cosine Similarity](https://www.tensortonic.com/problems/cosine-similarity), [Hit Rate at K](https://www.tensortonic.com/problems/hit-rate-at-k) |
-| Ranking metrics | [Ranking metrics](https://www.tensortonic.com/ml-design/ranking-metrics) | [NDCG](https://www.tensortonic.com/problems/ndcg), [Compute AUC](https://www.tensortonic.com/problems/auc) |
-| Ads and integrity | [Sampling](https://www.tensortonic.com/ml-design/sampling), [Adversaries](https://www.tensortonic.com/ml-design/adversaries) | [Recalibrate Probabilities After Negative Downsampling](https://www.tensortonic.com/problems/recalibrate-after-downsampling), [Choose a Threshold Under a Precision Constraint](https://www.tensortonic.com/problems/threshold-under-precision-constraint) |
-| Launch decisions | [Feedback loops](https://www.tensortonic.com/ml-design/feedback-loops), [Experiments](https://www.tensortonic.com/ml-design/experiments) | [A/B Test on Conversion Rates](https://www.tensortonic.com/problems/ab-test-conversion-rates) |
+| Framing the problem | [ML System Design Interview Framework](https://www.tensortonic.com/ml-design/interview-framework?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Labels](https://www.tensortonic.com/ml-design/labels?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) | |
+| Retrieval and ranking | [Retrieval and ranking pipelines](https://www.tensortonic.com/ml-design/retrieval-ranking?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Embeddings](https://www.tensortonic.com/ml-design/embeddings?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) | [Implement Cosine Similarity](https://www.tensortonic.com/problems/cosine-similarity?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Hit Rate at K](https://www.tensortonic.com/problems/hit-rate-at-k?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) |
+| Ranking metrics | [Ranking metrics](https://www.tensortonic.com/ml-design/ranking-metrics?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) | [NDCG](https://www.tensortonic.com/problems/ndcg?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Compute AUC](https://www.tensortonic.com/problems/auc?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) |
+| Ads and integrity | [Sampling](https://www.tensortonic.com/ml-design/sampling?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Adversaries](https://www.tensortonic.com/ml-design/adversaries?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) | [Recalibrate Probabilities After Negative Downsampling](https://www.tensortonic.com/problems/recalibrate-after-downsampling?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Choose a Threshold Under a Precision Constraint](https://www.tensortonic.com/problems/threshold-under-precision-constraint?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) |
+| Launch decisions | [Feedback loops](https://www.tensortonic.com/ml-design/feedback-loops?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Experiments](https://www.tensortonic.com/ml-design/experiments?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) | [A/B Test on Conversion Rates](https://www.tensortonic.com/problems/ab-test-conversion-rates?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) |
 
 ## What does the Meta behavioral interview ask?
 
@@ -62,7 +62,7 @@ The Meta behavioral interview asks for specific stories about resolving conflict
 3. Tell me about a project you started before anyone could say what success looked like.
 4. Tell me about a time you stopped work on something other people still wanted.
 
-Keep each story to about two minutes before follow-ups. The guide on [how to explain an ML project in an interview](https://www.tensortonic.com/guides/explain-ml-project-in-interview) helps with structure.
+Keep each story to about two minutes before follow-ups. The guide on [how to explain an ML project in an interview](https://www.tensortonic.com/guides/explain-ml-project-in-interview?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) helps with structure.
 
 ## How long should you prepare for a Meta machine learning engineer interview?
 
@@ -77,4 +77,4 @@ Four weeks at 10 to 15 hours a week is a workable plan for someone who writes Py
 
 ## Where can you read more?
 
-The full guide is [Meta machine learning engineer interview](https://www.tensortonic.com/guides/meta-machine-learning-engineer-interview).
+The full guide is [Meta machine learning engineer interview](https://www.tensortonic.com/guides/meta-machine-learning-engineer-interview?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep).

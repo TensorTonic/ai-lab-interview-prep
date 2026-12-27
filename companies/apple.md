@@ -28,7 +28,7 @@ The Apple coding rounds ask algorithm problems of medium to hard difficulty, usu
 3. A calendar event repeats every two weeks on Monday and Thursday, with a few dates canceled. Return the next five dates after a given day. Then find the first date on which two repeating events fall on the same day.
 4. Build a settings store that sets and reads values by name. Then let a value fall back from the device to the account to the system default. Then notify every part of the app that is watching a setting when the value it sees changes.
 
-Free problems that use the same techniques are [Moving Median](https://www.tensortonic.com/problems/moving-median) for sliding windows, [Topologically Sort a Computation DAG](https://www.tensortonic.com/problems/autograd-l05-topological-sort) for graphs and [Levenshtein Edit Distance](https://www.tensortonic.com/problems/edit-distance) for dynamic programming.
+Free problems that use the same techniques are [Moving Median](https://www.tensortonic.com/problems/moving-median?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) for sliding windows, [Topologically Sort a Computation DAG](https://www.tensortonic.com/problems/autograd-l05-topological-sort?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) for graphs and [Levenshtein Edit Distance](https://www.tensortonic.com/problems/edit-distance?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) for dynamic programming.
 
 ## What do the Apple ML fundamentals and ML coding rounds ask?
 
@@ -41,10 +41,10 @@ The Apple ML fundamentals round asks quick questions on core ML, and the ML codi
 
 | Topic | Read | Practice |
 | --- | --- | --- |
-| Metrics | [Classification metrics](https://www.tensortonic.com/ml-design/classification-metrics) | [Compute Accuracy, Precision, Recall, F1](https://www.tensortonic.com/problems/classification-metrics), [Intersection over Union](https://www.tensortonic.com/problems/iou-bounding-box) |
-| Clustering and neighbors | [Machine learning from scratch](https://www.tensortonic.com/guides/machine-learning-from-scratch) | [K-Means Centroid Update](https://www.tensortonic.com/problems/k-means-centroid-update), [KNN Distance and Neighbor Lookup](https://www.tensortonic.com/problems/knn-distance) |
-| Vision layers | [BatchNorm, LayerNorm and RMSNorm](https://www.tensortonic.com/guides/batchnorm-vs-layernorm-vs-rmsnorm) | [2D Convolution (Image Filtering)](https://www.tensortonic.com/problems/conv2d-image-filtering), [Batch Normalization (Forward)](https://www.tensortonic.com/problems/batch-normalization) |
-| Text | [Embeddings](https://www.tensortonic.com/ml-design/embeddings) | [TF-IDF Vectorizer](https://www.tensortonic.com/problems/tfidf-vectorizer) |
+| Metrics | [Classification metrics](https://www.tensortonic.com/ml-design/classification-metrics?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) | [Compute Accuracy, Precision, Recall, F1](https://www.tensortonic.com/problems/classification-metrics?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Intersection over Union](https://www.tensortonic.com/problems/iou-bounding-box?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) |
+| Clustering and neighbors | [Machine learning from scratch](https://www.tensortonic.com/guides/machine-learning-from-scratch?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) | [K-Means Centroid Update](https://www.tensortonic.com/problems/k-means-centroid-update?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [KNN Distance and Neighbor Lookup](https://www.tensortonic.com/problems/knn-distance?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) |
+| Vision layers | [BatchNorm, LayerNorm and RMSNorm](https://www.tensortonic.com/guides/batchnorm-vs-layernorm-vs-rmsnorm?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) | [2D Convolution (Image Filtering)](https://www.tensortonic.com/problems/conv2d-image-filtering?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Batch Normalization (Forward)](https://www.tensortonic.com/problems/batch-normalization?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) |
+| Text | [Embeddings](https://www.tensortonic.com/ml-design/embeddings?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) | [TF-IDF Vectorizer](https://www.tensortonic.com/problems/tfidf-vectorizer?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) |
 
 ## What does Apple ask about on-device ML and LLMs?
 
@@ -54,7 +54,7 @@ Apple teams that ship models on phones and watches ask how you would meet limits
 2. The same photo gives slightly different predictions on two generations of phone. Explain what could cause it, and when it would matter to a person using the feature.
 3. A writing assistant sounds just as sure when it is wrong. Explain how you would decide when it should say that it does not know.
 
-Free reading is the lessons on [quantization](https://www.tensortonic.com/llm-internals/quantization), the [KV cache](https://www.tensortonic.com/llm-internals/kv-cache) and [RAG](https://www.tensortonic.com/llm-internals/rag). Free problems are [Decode Attention with a KV Cache](https://www.tensortonic.com/problems/cs336-l10-kv-cache-decode-step) and [Text Chunking for RAG](https://www.tensortonic.com/problems/text-chunking).
+Free reading is the lessons on [quantization](https://www.tensortonic.com/llm-internals/quantization?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), the [KV cache](https://www.tensortonic.com/llm-internals/kv-cache?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) and [RAG](https://www.tensortonic.com/llm-internals/rag?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep). Free problems are [Decode Attention with a KV Cache](https://www.tensortonic.com/problems/cs336-l10-kv-cache-decode-step?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) and [Text Chunking for RAG](https://www.tensortonic.com/problems/text-chunking?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep).
 
 ## What does the Apple ML system design round ask?
 
@@ -64,7 +64,7 @@ The Apple ML system design round asks for a complete ML feature, and many prompt
 2. Design a feature that lets people select and copy the text inside a photo, in any language the phone supports.
 3. Design a feature that learns when a person usually unplugs their phone and slows charging overnight to protect the battery.
 
-Free reading is the [ML System Design Interview Framework](https://www.tensortonic.com/ml-design/interview-framework) and the lessons on [latency](https://www.tensortonic.com/ml-design/latency) and [labels](https://www.tensortonic.com/ml-design/labels).
+Free reading is the [ML System Design Interview Framework](https://www.tensortonic.com/ml-design/interview-framework?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) and the lessons on [latency](https://www.tensortonic.com/ml-design/latency?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) and [labels](https://www.tensortonic.com/ml-design/labels?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep).
 
 ## What do the Apple project and behavioral rounds ask?
 
@@ -75,7 +75,7 @@ The hiring manager screen usually goes deep on one project, and the behavioral r
 3. Tell me about a time a designer or product manager wanted something the model could not do.
 4. Which Apple feature that uses machine learning would you change first, and how?
 
-The guide on [how to explain an ML project in an interview](https://www.tensortonic.com/guides/explain-ml-project-in-interview) gives a structure.
+The guide on [how to explain an ML project in an interview](https://www.tensortonic.com/guides/explain-ml-project-in-interview?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) gives a structure.
 
 ## How long should you prepare for an Apple machine learning engineer interview?
 
@@ -90,4 +90,4 @@ Four weeks at 10 to 15 hours a week is a workable plan for someone who already b
 
 ## Where can you read more?
 
-The full guide is [Apple machine learning engineer interview](https://www.tensortonic.com/guides/apple-machine-learning-engineer-interview).
+The full guide is [Apple machine learning engineer interview](https://www.tensortonic.com/guides/apple-machine-learning-engineer-interview?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep).

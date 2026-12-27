@@ -26,7 +26,7 @@ The Microsoft coding round asks one or two algorithm problems in about an hour, 
 2. A document has thousands of saved versions. Find the first version that contains a given sentence while opening as few versions as possible. Then explain what goes wrong if the sentence was removed and added back.
 3. Emails arrive as a list of message IDs, each with the ID it replies to. Rebuild every thread in order, and decide what to do with a reply whose parent is missing.
 
-Free problems that use the same techniques are [Levenshtein Edit Distance](https://www.tensortonic.com/problems/edit-distance) for dynamic programming, [Moving Median](https://www.tensortonic.com/problems/moving-median) for sliding windows and [Topologically Sort a Computation DAG](https://www.tensortonic.com/problems/autograd-l05-topological-sort) for graphs.
+Free problems that use the same techniques are [Levenshtein Edit Distance](https://www.tensortonic.com/problems/edit-distance?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) for dynamic programming, [Moving Median](https://www.tensortonic.com/problems/moving-median?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) for sliding windows and [Topologically Sort a Computation DAG](https://www.tensortonic.com/problems/autograd-l05-topological-sort?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) for graphs.
 
 ## What does the Microsoft ML coding round ask?
 
@@ -36,7 +36,7 @@ The Microsoft ML coding round asks you to write a classic model or layer without
 2. Write a text classifier that averages word vectors and applies one linear layer. Then handle documents of different lengths in the same batch.
 3. Write a classifier that assigns each example to the class with the nearest average. Then update the averages as labeled examples arrive one at a time.
 
-Free problems for this round are [Linear Regression Closed Form](https://www.tensortonic.com/problems/linear-regression-closed-form), [Logistic Regression Training Loop](https://www.tensortonic.com/problems/logistic-regression-training), [K-Means Assignment Step](https://www.tensortonic.com/problems/k-means-assignment), [Numerically Stable Softmax](https://www.tensortonic.com/problems/softmax-function) and [Implement Causal Masking for Attention](https://www.tensortonic.com/problems/causal-masking).
+Free problems for this round are [Linear Regression Closed Form](https://www.tensortonic.com/problems/linear-regression-closed-form?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Logistic Regression Training Loop](https://www.tensortonic.com/problems/logistic-regression-training?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [K-Means Assignment Step](https://www.tensortonic.com/problems/k-means-assignment?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Numerically Stable Softmax](https://www.tensortonic.com/problems/softmax-function?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) and [Implement Causal Masking for Attention](https://www.tensortonic.com/problems/causal-masking?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep).
 
 ## What statistics and experiment questions does Microsoft ask?
 
@@ -49,9 +49,9 @@ Microsoft asks about hypothesis tests, the central limit theorem, regression and
 
 | Topic | Read | Practice |
 | --- | --- | --- |
-| Tests and intervals | [Hypothesis testing](https://www.tensortonic.com/ml-math/statistics/hypothesis-testing), [Central limit theorem](https://www.tensortonic.com/ml-math/statistics/central-limit-theorem) | [One-Sample t-Test](https://www.tensortonic.com/problems/t-test-one-sample), [Bootstrap Mean and Confidence Interval](https://www.tensortonic.com/problems/bootstrap-mean) |
-| Experiments | [A/B testing](https://www.tensortonic.com/ml-math/statistics/ab-testing), [Type I and type II errors](https://www.tensortonic.com/ml-math/statistics/type-one-vs-two) | [A/B Test on Conversion Rates](https://www.tensortonic.com/problems/ab-test-conversion-rates) |
-| Data cleaning | [Leakage](https://www.tensortonic.com/ml-design/leakage) | [Impute Missing Values](https://www.tensortonic.com/problems/impute-missing), [ETL Deduplication](https://www.tensortonic.com/problems/etl-deduplication), [Winsorize Data by Percentile](https://www.tensortonic.com/problems/winsorization) |
+| Tests and intervals | [Hypothesis testing](https://www.tensortonic.com/ml-math/statistics/hypothesis-testing?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Central limit theorem](https://www.tensortonic.com/ml-math/statistics/central-limit-theorem?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) | [One-Sample t-Test](https://www.tensortonic.com/problems/t-test-one-sample?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Bootstrap Mean and Confidence Interval](https://www.tensortonic.com/problems/bootstrap-mean?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) |
+| Experiments | [A/B testing](https://www.tensortonic.com/ml-math/statistics/ab-testing?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Type I and type II errors](https://www.tensortonic.com/ml-math/statistics/type-one-vs-two?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) | [A/B Test on Conversion Rates](https://www.tensortonic.com/problems/ab-test-conversion-rates?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) |
+| Data cleaning | [Leakage](https://www.tensortonic.com/ml-design/leakage?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) | [Impute Missing Values](https://www.tensortonic.com/problems/impute-missing?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [ETL Deduplication](https://www.tensortonic.com/problems/etl-deduplication?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Winsorize Data by Percentile](https://www.tensortonic.com/problems/winsorization?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) |
 
 ## What does the Microsoft data analysis task ask?
 
@@ -67,7 +67,7 @@ The Microsoft ML design round asks for an ML system for a product close to what 
 2. Design a system that predicts which cloud servers will fail in the next day so that work can be moved off them first.
 3. Design a system that flags a sign-in that is probably not the account owner, and decide what the person sees when it is wrong.
 
-Free reading is the [ML System Design Interview Framework](https://www.tensortonic.com/ml-design/interview-framework) and the lessons on [evaluating generated answers](https://www.tensortonic.com/ml-design/generative-evaluation), [monitoring](https://www.tensortonic.com/ml-design/monitoring) and [adversaries](https://www.tensortonic.com/ml-design/adversaries).
+Free reading is the [ML System Design Interview Framework](https://www.tensortonic.com/ml-design/interview-framework?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) and the lessons on [evaluating generated answers](https://www.tensortonic.com/ml-design/generative-evaluation?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [monitoring](https://www.tensortonic.com/ml-design/monitoring?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) and [adversaries](https://www.tensortonic.com/ml-design/adversaries?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep).
 
 ## What do the Microsoft project and behavioral rounds ask?
 
@@ -78,7 +78,7 @@ The Microsoft project round follows one project or paper into the details, and t
 3. Tell me about a time another team's work made yours better, and how you made sure they got credit.
 4. Tell me about a time a customer used what you built in a way you did not expect.
 
-Microsoft's interview tips recommend ending each story with a reflection on what you learned. The guide on [how to explain an ML project in an interview](https://www.tensortonic.com/guides/explain-ml-project-in-interview) helps with the project part.
+Microsoft's interview tips recommend ending each story with a reflection on what you learned. The guide on [how to explain an ML project in an interview](https://www.tensortonic.com/guides/explain-ml-project-in-interview?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) helps with the project part.
 
 ## How long should you prepare for a Microsoft Data and Applied Scientist interview?
 
@@ -93,4 +93,4 @@ Four weeks at 10 to 15 hours a week is a workable plan for someone who writes Py
 
 ## Where can you read more?
 
-The full guide is [Microsoft Data and Applied Scientist interview](https://www.tensortonic.com/guides/microsoft-data-and-applied-scientist-interview).
+The full guide is [Microsoft Data and Applied Scientist interview](https://www.tensortonic.com/guides/microsoft-data-and-applied-scientist-interview?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep).

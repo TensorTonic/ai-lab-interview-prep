@@ -25,7 +25,7 @@ The Amazon coding round asks a medium-level algorithm problem in working code, a
 2. Customers type return codes with one wrong character. Given a list of a million valid codes, find the codes each customer could have meant. Then handle two swapped characters.
 3. Given monthly ratings for every product, return the products whose average rating fell three months in a row. Then do it as new ratings arrive one at a time.
 
-Free problems that use the same techniques are [Topologically Sort a Computation DAG](https://www.tensortonic.com/problems/autograd-l05-topological-sort) for graphs, [Moving Median](https://www.tensortonic.com/problems/moving-median) for windows and [Point-in-Time Feature Join](https://www.tensortonic.com/problems/point-in-time-feature-join) for lookups by timestamp. The [Python Data Structures Sprint](https://www.tensortonic.com/assessments/ds-python-data-structures-sprint) is a timed warm-up.
+Free problems that use the same techniques are [Topologically Sort a Computation DAG](https://www.tensortonic.com/problems/autograd-l05-topological-sort?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) for graphs, [Moving Median](https://www.tensortonic.com/problems/moving-median?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) for windows and [Point-in-Time Feature Join](https://www.tensortonic.com/problems/point-in-time-feature-join?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) for lookups by timestamp. The [Python Data Structures Sprint](https://www.tensortonic.com/assessments/ds-python-data-structures-sprint?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) is a timed warm-up.
 
 ## What does the Amazon ML breadth round ask?
 
@@ -38,11 +38,11 @@ The Amazon ML breadth round covers classic ML, statistics and deep learning with
 
 | Topic | Read | Practice |
 | --- | --- | --- |
-| Regression | [Regularization](https://www.tensortonic.com/ml-math/optimization/regularization), [Maximum likelihood](https://www.tensortonic.com/ml-math/statistics/maximum-likelihood-estimation) | [Ridge Regression](https://www.tensortonic.com/problems/ridge-regression), [Logistic Regression Training Loop](https://www.tensortonic.com/problems/logistic-regression-training) |
-| Trees and Bayes | [Machine learning from scratch](https://www.tensortonic.com/guides/machine-learning-from-scratch) | [Decision Tree Best Split](https://www.tensortonic.com/problems/decision-tree-split), [Gaussian Naive Bayes](https://www.tensortonic.com/problems/gaussian-naive-bayes) |
-| Clustering and PCA | [PCA](https://www.tensortonic.com/ml-math/linear-algebra/pca) | [K-Means Assignment Step](https://www.tensortonic.com/problems/k-means-assignment), [Silhouette Score](https://www.tensortonic.com/problems/silhouette-score) |
-| Metrics | [Classification metrics](https://www.tensortonic.com/ml-design/classification-metrics) | [ROC Curve from Scores](https://www.tensortonic.com/problems/roc-curve) |
-| Statistics | [t-test](https://www.tensortonic.com/ml-math/statistics/t-test) | [A/B Test on Conversion Rates](https://www.tensortonic.com/problems/ab-test-conversion-rates), [Bootstrap Mean and Confidence Interval](https://www.tensortonic.com/problems/bootstrap-mean) |
+| Regression | [Regularization](https://www.tensortonic.com/ml-math/optimization/regularization?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Maximum likelihood](https://www.tensortonic.com/ml-math/statistics/maximum-likelihood-estimation?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) | [Ridge Regression](https://www.tensortonic.com/problems/ridge-regression?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Logistic Regression Training Loop](https://www.tensortonic.com/problems/logistic-regression-training?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) |
+| Trees and Bayes | [Machine learning from scratch](https://www.tensortonic.com/guides/machine-learning-from-scratch?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) | [Decision Tree Best Split](https://www.tensortonic.com/problems/decision-tree-split?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Gaussian Naive Bayes](https://www.tensortonic.com/problems/gaussian-naive-bayes?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) |
+| Clustering and PCA | [PCA](https://www.tensortonic.com/ml-math/linear-algebra/pca?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) | [K-Means Assignment Step](https://www.tensortonic.com/problems/k-means-assignment?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Silhouette Score](https://www.tensortonic.com/problems/silhouette-score?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) |
+| Metrics | [Classification metrics](https://www.tensortonic.com/ml-design/classification-metrics?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) | [ROC Curve from Scores](https://www.tensortonic.com/problems/roc-curve?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) |
+| Statistics | [t-test](https://www.tensortonic.com/ml-math/statistics/t-test?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) | [A/B Test on Conversion Rates](https://www.tensortonic.com/problems/ab-test-conversion-rates?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Bootstrap Mean and Confidence Interval](https://www.tensortonic.com/problems/bootstrap-mean?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) |
 
 ## What do Amazon teams that train large models ask?
 
@@ -51,7 +51,7 @@ Amazon teams that train large models can also ask about fine-tuning, attention a
 1. A team wants to swap a small fine-tuned model for a much larger general one that scores two points higher. Explain what you would ask before you agreed.
 2. A model was fine-tuned on support chats and has become worse at everything else. Explain why that happens, and how you would have caught it before release.
 
-Free problems are [Decode Attention with a KV Cache](https://www.tensortonic.com/problems/cs336-l10-kv-cache-decode-step) and [Causal Grouped-Query Attention](https://www.tensortonic.com/problems/cs336-l03-causal-grouped-query-attention). The lessons on [LoRA](https://www.tensortonic.com/llm-internals/lora) and [RLHF](https://www.tensortonic.com/llm-internals/rlhf) cover the ideas behind fine-tuning.
+Free problems are [Decode Attention with a KV Cache](https://www.tensortonic.com/problems/cs336-l10-kv-cache-decode-step?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) and [Causal Grouped-Query Attention](https://www.tensortonic.com/problems/cs336-l03-causal-grouped-query-attention?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep). The lessons on [LoRA](https://www.tensortonic.com/llm-internals/lora?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) and [RLHF](https://www.tensortonic.com/llm-internals/rlhf?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) cover the ideas behind fine-tuning.
 
 ## What does the Amazon science application round ask?
 
@@ -60,7 +60,7 @@ The Amazon science application round gives you a business problem and questions 
 1. Recommend a shoe size to a customer, when sizes differ between brands and one account is often shared by a family.
 2. Decide how many units of a brand-new product to buy when it has no sales history. Explain the cost of ordering too many and too few.
 
-Free reading is the [ML System Design Interview Framework](https://www.tensortonic.com/ml-design/interview-framework) and the lessons on [when to use ML](https://www.tensortonic.com/ml-design/when-to-use-ml), [baselines](https://www.tensortonic.com/ml-design/baselines) and [cold start](https://www.tensortonic.com/ml-design/cold-start).
+Free reading is the [ML System Design Interview Framework](https://www.tensortonic.com/ml-design/interview-framework?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) and the lessons on [when to use ML](https://www.tensortonic.com/ml-design/when-to-use-ml?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [baselines](https://www.tensortonic.com/ml-design/baselines?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) and [cold start](https://www.tensortonic.com/ml-design/cold-start?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep).
 
 ## What does the Amazon science depth round ask?
 
@@ -70,7 +70,7 @@ The Amazon science depth round takes one of your projects and follows it down to
 2. What was the simplest approach that could have worked, and how close did it get?
 3. Which claim in the project would a reviewer attack first, and how would you answer?
 
-The guide on [how to explain an ML project in an interview](https://www.tensortonic.com/guides/explain-ml-project-in-interview) covers the structure.
+The guide on [how to explain an ML project in an interview](https://www.tensortonic.com/guides/explain-ml-project-in-interview?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) covers the structure.
 
 ## How do Leadership Principles work in the Amazon interview?
 
@@ -96,4 +96,4 @@ Four weeks at 10 to 15 hours a week is a workable plan for someone who already b
 
 ## Where can you read more?
 
-The full guide is [Amazon applied scientist interview](https://www.tensortonic.com/guides/amazon-applied-scientist-interview).
+The full guide is [Amazon applied scientist interview](https://www.tensortonic.com/guides/amazon-applied-scientist-interview?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep).

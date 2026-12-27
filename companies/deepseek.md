@@ -28,10 +28,10 @@ The DeepSeek written test asks you to write model code and derive training objec
 
 | Topic | Read | Practice |
 | --- | --- | --- |
-| Attention and position | [Attention in LLMs](https://www.tensortonic.com/llm-internals/attention-mechanism), [RoPE](https://www.tensortonic.com/llm-internals/rope) | [RoPE: Rotary Query and Key Embeddings](https://www.tensortonic.com/problems/cs336-l03-rotary-query-key-embeddings), [RMSNorm Forward Pass](https://www.tensortonic.com/problems/cs336-l03-rmsnorm-forward) |
-| Decoding | [KV cache](https://www.tensortonic.com/llm-internals/kv-cache) | [Decode Attention with a KV Cache](https://www.tensortonic.com/problems/cs336-l10-kv-cache-decode-step) |
-| Mixture of experts | [Mixture of experts](https://www.tensortonic.com/llm-internals/mixture-of-experts) | [Top-k MoE Router with Load Statistics](https://www.tensortonic.com/problems/cs336-l04-topk-moe-router) |
-| Post-training | [DPO](https://www.tensortonic.com/llm-internals/dpo), [GRPO](https://www.tensortonic.com/llm-internals/grpo) | [Implement the DPO Loss](https://www.tensortonic.com/problems/cs336-l15-direct-preference-optimization-loss), [Normalize GRPO Group Advantages](https://www.tensortonic.com/problems/cs336-l16-grpo-group-advantages) |
+| Attention and position | [Attention in LLMs](https://www.tensortonic.com/llm-internals/attention-mechanism?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [RoPE](https://www.tensortonic.com/llm-internals/rope?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) | [RoPE: Rotary Query and Key Embeddings](https://www.tensortonic.com/problems/cs336-l03-rotary-query-key-embeddings?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [RMSNorm Forward Pass](https://www.tensortonic.com/problems/cs336-l03-rmsnorm-forward?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) |
+| Decoding | [KV cache](https://www.tensortonic.com/llm-internals/kv-cache?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) | [Decode Attention with a KV Cache](https://www.tensortonic.com/problems/cs336-l10-kv-cache-decode-step?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) |
+| Mixture of experts | [Mixture of experts](https://www.tensortonic.com/llm-internals/mixture-of-experts?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) | [Top-k MoE Router with Load Statistics](https://www.tensortonic.com/problems/cs336-l04-topk-moe-router?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) |
+| Post-training | [DPO](https://www.tensortonic.com/llm-internals/dpo?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [GRPO](https://www.tensortonic.com/llm-internals/grpo?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) | [Implement the DPO Loss](https://www.tensortonic.com/problems/cs336-l15-direct-preference-optimization-loss?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Normalize GRPO Group Advantages](https://www.tensortonic.com/problems/cs336-l16-grpo-group-advantages?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) |
 
 ## What does the DeepSeek technical interview ask LLM Researchers?
 
@@ -49,7 +49,7 @@ The DeepSeek coding rounds ask algorithm problems that often have a language mod
 2. Read a nested list of numbers written as text, such as the printed value of a tensor, and return its shape. If the rows have different lengths, report the position of the first one that does not fit.
 3. Given the text of a prompt template with named slots, fill it from a dictionary and report every slot that is missing. Then support templates that include other templates, and detect a template that includes itself.
 
-Free problems that use related techniques are [Find Reusable Prefixes in a KV Trie](https://www.tensortonic.com/problems/cs336-l18-kv-prefix-trie), [Topologically Sort a Computation DAG](https://www.tensortonic.com/problems/autograd-l05-topological-sort) and [Levenshtein Edit Distance](https://www.tensortonic.com/problems/edit-distance).
+Free problems that use related techniques are [Find Reusable Prefixes in a KV Trie](https://www.tensortonic.com/problems/cs336-l18-kv-prefix-trie?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Topologically Sort a Computation DAG](https://www.tensortonic.com/problems/autograd-l05-topological-sort?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) and [Levenshtein Edit Distance](https://www.tensortonic.com/problems/edit-distance?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep).
 
 ## What does the DeepSeek AI infra round ask?
 
@@ -61,9 +61,9 @@ The DeepSeek AI infra round asks where time and memory go on a GPU and across a 
 
 | Topic | Read | Practice |
 | --- | --- | --- |
-| Attention kernels | [FlashAttention Explained](https://www.tensortonic.com/llm-internals/flash-attention) | [Global-Memory Coalescing Counter](https://www.tensortonic.com/problems/cs336-l05-global-memory-coalescing) |
-| Memory estimates | [Mixed precision](https://www.tensortonic.com/llm-internals/mixed-precision) | [Account for ZeRO Memory by Stage](https://www.tensortonic.com/problems/cs336-l08-zero-memory-accounting), [Mixed-Precision Training Memory Accountant](https://www.tensortonic.com/problems/cs336-l02-training-memory-accountant) |
-| Parallel training | [Data, tensor and pipeline parallelism](https://www.tensortonic.com/guides/data-vs-tensor-vs-pipeline-parallelism) | [Measure Pipeline Bubble Utilization](https://www.tensortonic.com/problems/cs336-l08-pipeline-bubble-utilization), [Synchronize Data-Parallel Gradients](https://www.tensortonic.com/problems/cs336-l07-data-parallel-gradient-sync) |
+| Attention kernels | [FlashAttention Explained](https://www.tensortonic.com/llm-internals/flash-attention?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) | [Global-Memory Coalescing Counter](https://www.tensortonic.com/problems/cs336-l05-global-memory-coalescing?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) |
+| Memory estimates | [Mixed precision](https://www.tensortonic.com/llm-internals/mixed-precision?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) | [Account for ZeRO Memory by Stage](https://www.tensortonic.com/problems/cs336-l08-zero-memory-accounting?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Mixed-Precision Training Memory Accountant](https://www.tensortonic.com/problems/cs336-l02-training-memory-accountant?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) |
+| Parallel training | [Data, tensor and pipeline parallelism](https://www.tensortonic.com/guides/data-vs-tensor-vs-pipeline-parallelism?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) | [Measure Pipeline Bubble Utilization](https://www.tensortonic.com/problems/cs336-l08-pipeline-bubble-utilization?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Synchronize Data-Parallel Gradients](https://www.tensortonic.com/problems/cs336-l07-data-parallel-gradient-sync?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) |
 
 ## What does the DeepSeek system design round ask?
 
@@ -72,7 +72,7 @@ The DeepSeek system design round carries more weight for senior infra roles than
 1. Design the way a new version of an attention kernel reaches a training cluster, so that a version that is faster and slightly wrong gets caught before a long run uses it.
 2. Design the collection of metrics and logs from 5,000 GPUs, so that an engineer can find out in the morning why a run slowed down during the night.
 
-Free reading is the lessons on [LLM serving](https://www.tensortonic.com/ml-design/llm-serving) and [scale and latency estimates](https://www.tensortonic.com/ml-design/scale-and-latency).
+Free reading is the lessons on [LLM serving](https://www.tensortonic.com/ml-design/llm-serving?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) and [scale and latency estimates](https://www.tensortonic.com/ml-design/scale-and-latency?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep).
 
 ## What does the DeepSeek project discussion ask?
 
@@ -82,7 +82,7 @@ The DeepSeek project discussion asks how you thought while doing the work, and i
 2. Which part of your project did you understand least when you started, and how did you learn it?
 3. Which DeepSeek paper or open-source release would you extend, and what would the first experiment be?
 
-Read the technical reports closest to your role, and the code of FlashMLA, DeepEP or DeepGEMM if you are on the infra side. The guide on [how to explain an ML project in an interview](https://www.tensortonic.com/guides/explain-ml-project-in-interview) helps with structure.
+Read the technical reports closest to your role, and the code of FlashMLA, DeepEP or DeepGEMM if you are on the infra side. The guide on [how to explain an ML project in an interview](https://www.tensortonic.com/guides/explain-ml-project-in-interview?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) helps with structure.
 
 ## How long should you prepare for a DeepSeek interview?
 
@@ -97,4 +97,4 @@ Four weeks at 10 to 15 hours a week is a workable plan for someone who already t
 
 ## Where can you read more?
 
-The full guide is [DeepSeek LLM researcher and AI infra interview](https://www.tensortonic.com/guides/deepseek-llm-interview).
+The full guide is [DeepSeek LLM researcher and AI infra interview](https://www.tensortonic.com/guides/deepseek-llm-interview?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep).

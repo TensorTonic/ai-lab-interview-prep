@@ -28,7 +28,7 @@ The OpenAI practical coding screen asks you to build something that grows in lev
 2. Build an autocomplete index that stores words with counts and returns the most frequent words for a prefix. Then let a count change or a word be removed while the results stay correct. Then return words that are one typo away from the prefix.
 3. Build a package installer that installs a package after everything it depends on, in a valid order. Then refuse an install that would create a circular dependency. Then add an uninstall that removes a dependency only when nothing else needs it.
 
-The [Python Data Structures Sprint](https://www.tensortonic.com/assessments/ds-python-data-structures-sprint) is a different kind of test, a timed 60-minute set of array, set, list and two-pointer problems. It does not have the growing-levels format, but it keeps your Python fast under a clock.
+The [Python Data Structures Sprint](https://www.tensortonic.com/assessments/ds-python-data-structures-sprint?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) is a different kind of test, a timed 60-minute set of array, set, list and two-pointer problems. It does not have the growing-levels format, but it keeps your Python fast under a clock.
 
 ## What does the OpenAI ML coding round ask?
 
@@ -39,7 +39,7 @@ The OpenAI ML coding round asks you to implement or fix model code in NumPy or P
 3. Write a learning rate schedule with a linear warmup and a linear decay, and plot the rate over the full run.
 4. Write grouped-query attention, where several query heads share one key and value head, and explain what it saves at inference time.
 
-Free problems on the same ideas are [Implement Causal Masking for Attention](https://www.tensortonic.com/problems/causal-masking), [Gradient Accumulation Equivalence](https://www.tensortonic.com/problems/cs336-l02-gradient-accumulation-step), [Warmup + Linear Decay LR Schedule](https://www.tensortonic.com/problems/warmup-decay-lr) and [Causal Grouped-Query Attention](https://www.tensortonic.com/problems/cs336-l03-causal-grouped-query-attention).
+Free problems on the same ideas are [Implement Causal Masking for Attention](https://www.tensortonic.com/problems/causal-masking?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Gradient Accumulation Equivalence](https://www.tensortonic.com/problems/cs336-l02-gradient-accumulation-step?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Warmup + Linear Decay LR Schedule](https://www.tensortonic.com/problems/warmup-decay-lr?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) and [Causal Grouped-Query Attention](https://www.tensortonic.com/problems/cs336-l03-causal-grouped-query-attention?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep).
 
 ## What does the OpenAI PyTorch debugging round ask?
 
@@ -50,7 +50,7 @@ The OpenAI PyTorch debugging round gives you a training run or a model that prod
 3. Validation accuracy is much higher than test accuracy on data from the same source. Explain how you would look for leakage.
 4. A model gives different outputs for the same input in evaluation. Name the usual causes and how you would confirm each one.
 
-The best free reading for this round is the guide on [why a training loss is not decreasing](https://www.tensortonic.com/guides/training-loss-not-decreasing), which starts from the shape of the loss curve and gives the likely causes and a first check for each.
+The best free reading for this round is the guide on [why a training loss is not decreasing](https://www.tensortonic.com/guides/training-loss-not-decreasing?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), which starts from the shape of the loss curve and gives the likely causes and a first check for each.
 
 ## What does the OpenAI applied statistics round ask?
 
@@ -62,7 +62,7 @@ The OpenAI applied statistics round asks whether an eval score or a comparison b
 4. Two models both score 97% on an eval. Explain what that tells you about the eval and what you would do next.
 5. Half of the questions in an eval were written from the same 20 source documents. Explain why a standard confidence interval is too narrow here.
 
-Free practice is [Bootstrap Mean and Confidence Interval](https://www.tensortonic.com/problems/bootstrap-mean), the [One-Sample t-Test](https://www.tensortonic.com/problems/t-test-one-sample), and the lessons on [confidence intervals](https://www.tensortonic.com/ml-math/statistics/confidence-interval) and [hypothesis testing](https://www.tensortonic.com/ml-math/statistics/hypothesis-testing).
+Free practice is [Bootstrap Mean and Confidence Interval](https://www.tensortonic.com/problems/bootstrap-mean?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), the [One-Sample t-Test](https://www.tensortonic.com/problems/t-test-one-sample?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), and the lessons on [confidence intervals](https://www.tensortonic.com/ml-math/statistics/confidence-interval?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) and [hypothesis testing](https://www.tensortonic.com/ml-math/statistics/hypothesis-testing?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep).
 
 ## What does the OpenAI Forward Deployed Engineer take-home ask?
 
@@ -73,7 +73,7 @@ The OpenAI Forward Deployed Engineer take-home asks you to build an application 
 3. Explain what your build does when a user uploads a scanned file or a file in another language.
 4. Explain which data you would log from each request and which data you must never log.
 
-The review can also probe chunking and retrieval choices, and free practice for those is the [Build RAG From Scratch project](https://www.tensortonic.com/projects/rag-from-scratch), [Text Chunking for RAG](https://www.tensortonic.com/problems/text-chunking), [Implement BM25 Ranking](https://www.tensortonic.com/problems/bm25), [Implement Cosine Similarity](https://www.tensortonic.com/problems/cosine-similarity) and [Precision and Recall at K](https://www.tensortonic.com/problems/precision-recall-at-k). The [RAG lesson](https://www.tensortonic.com/llm-internals/rag) covers the ideas behind them.
+The review can also probe chunking and retrieval choices, and free practice for those is the [Build RAG From Scratch project](https://www.tensortonic.com/projects/rag-from-scratch?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Text Chunking for RAG](https://www.tensortonic.com/problems/text-chunking?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Implement BM25 Ranking](https://www.tensortonic.com/problems/bm25?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Implement Cosine Similarity](https://www.tensortonic.com/problems/cosine-similarity?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) and [Precision and Recall at K](https://www.tensortonic.com/problems/precision-recall-at-k?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep). The [RAG lesson](https://www.tensortonic.com/llm-internals/rag?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) covers the ideas behind them.
 
 ## What does the OpenAI customer solution design round ask?
 
@@ -83,7 +83,7 @@ The OpenAI customer solution design round gives you a customer problem and expec
 2. A travel company wants a voice assistant that rebooks customers after a cancelled flight. Compare a fully automated flow with one that hands off to a person on cost, risk and customer wait time.
 3. Three months after launch, a customer says usage of the assistant has dropped by half. Explain what you would look at first and who you would talk to.
 
-Free reading is the [ML System Design Interview Framework](https://www.tensortonic.com/ml-design/interview-framework), the [LLM serving lesson](https://www.tensortonic.com/ml-design/llm-serving) and the lesson on [evaluating generated answers](https://www.tensortonic.com/ml-design/generative-evaluation).
+Free reading is the [ML System Design Interview Framework](https://www.tensortonic.com/ml-design/interview-framework?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), the [LLM serving lesson](https://www.tensortonic.com/ml-design/llm-serving?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) and the lesson on [evaluating generated answers](https://www.tensortonic.com/ml-design/generative-evaluation?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep).
 
 ## What behavioral and values questions does OpenAI ask?
 
@@ -110,4 +110,4 @@ Four weeks is enough for most candidates who already do the work the role descri
 
 ## Where can you read more?
 
-The full guide is [How to prepare for an OpenAI interview](https://www.tensortonic.com/guides/openai-interview-process). Role guides cover the [Research Engineer](https://www.tensortonic.com/guides/openai-research-engineer-interview) and [Forward Deployed Engineer](https://www.tensortonic.com/guides/openai-forward-deployed-engineer-interview) loops round by round.
+The full guide is [How to prepare for an OpenAI interview](https://www.tensortonic.com/guides/openai-interview-process?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep). Role guides cover the [Research Engineer](https://www.tensortonic.com/guides/openai-research-engineer-interview?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) and [Forward Deployed Engineer](https://www.tensortonic.com/guides/openai-forward-deployed-engineer-interview?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) loops round by round.

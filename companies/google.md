@@ -27,7 +27,7 @@ The Google coding rounds ask one algorithm problem in 45 minutes, followed by ch
 3. Build a collection that adds a number, removes a number and returns a random member, all in constant time. Then allow the same number to be stored more than once, with each copy equally likely.
 4. Given the times at which one user loaded pages, group them into visits, where a gap of more than 30 minutes starts a new visit. Then do the same for a live stream that arrives slightly out of order.
 
-Free problems that use the same techniques are [Topologically Sort a Computation DAG](https://www.tensortonic.com/problems/autograd-l05-topological-sort) and [ETL Dependency Orchestration](https://www.tensortonic.com/problems/etl-dependency-orchestration) for graphs, [Levenshtein Edit Distance](https://www.tensortonic.com/problems/edit-distance) for dynamic programming and [Find Reusable Prefixes in a KV Trie](https://www.tensortonic.com/problems/cs336-l18-kv-prefix-trie) for tries. The [Python Data Structures Sprint](https://www.tensortonic.com/assessments/ds-python-data-structures-sprint) is a timed warm-up.
+Free problems that use the same techniques are [Topologically Sort a Computation DAG](https://www.tensortonic.com/problems/autograd-l05-topological-sort?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) and [ETL Dependency Orchestration](https://www.tensortonic.com/problems/etl-dependency-orchestration?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) for graphs, [Levenshtein Edit Distance](https://www.tensortonic.com/problems/edit-distance?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) for dynamic programming and [Find Reusable Prefixes in a KV Trie](https://www.tensortonic.com/problems/cs336-l18-kv-prefix-trie?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) for tries. The [Python Data Structures Sprint](https://www.tensortonic.com/assessments/ds-python-data-structures-sprint?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) is a timed warm-up.
 
 ## What does the Google ML domain round ask?
 
@@ -40,10 +40,10 @@ The Google ML domain round asks quick questions on ML fundamentals, and it somet
 
 | Topic | Read | Practice |
 | --- | --- | --- |
-| Metrics | [Classification metrics](https://www.tensortonic.com/ml-design/classification-metrics) | [Compute AUC](https://www.tensortonic.com/problems/auc), [Compute Accuracy, Precision, Recall, F1](https://www.tensortonic.com/problems/classification-metrics) |
-| Generalization | [Regularization](https://www.tensortonic.com/ml-math/optimization/regularization) | [Implement Dropout (Training Mode)](https://www.tensortonic.com/problems/dropout-training) |
-| Text models | [Perplexity](https://www.tensortonic.com/ml-math/information-theory/perplexity) | [Bigram Probabilities (Add-1 Smoothing)](https://www.tensortonic.com/problems/bigram-probabilities), [Naive Bayes Log-Likelihood (Bernoulli)](https://www.tensortonic.com/problems/naive-bayes-bernoulli) |
-| Classic models in code | [Machine learning from scratch](https://www.tensortonic.com/guides/machine-learning-from-scratch) | [Logistic Regression Training Loop](https://www.tensortonic.com/problems/logistic-regression-training) |
+| Metrics | [Classification metrics](https://www.tensortonic.com/ml-design/classification-metrics?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) | [Compute AUC](https://www.tensortonic.com/problems/auc?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Compute Accuracy, Precision, Recall, F1](https://www.tensortonic.com/problems/classification-metrics?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) |
+| Generalization | [Regularization](https://www.tensortonic.com/ml-math/optimization/regularization?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) | [Implement Dropout (Training Mode)](https://www.tensortonic.com/problems/dropout-training?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) |
+| Text models | [Perplexity](https://www.tensortonic.com/ml-math/information-theory/perplexity?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) | [Bigram Probabilities (Add-1 Smoothing)](https://www.tensortonic.com/problems/bigram-probabilities?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [Naive Bayes Log-Likelihood (Bernoulli)](https://www.tensortonic.com/problems/naive-bayes-bernoulli?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) |
+| Classic models in code | [Machine learning from scratch](https://www.tensortonic.com/guides/machine-learning-from-scratch?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) | [Logistic Regression Training Loop](https://www.tensortonic.com/problems/logistic-regression-training?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) |
 
 ## What does the Google ML system design round ask?
 
@@ -53,7 +53,7 @@ The Google ML system design round asks you to design an ML system for a large pr
 2. Design a feature that suggests three short replies to an email, and explain when it should suggest nothing.
 3. Design a system that finds businesses on a map that have closed for good, using signals from users and from the web.
 
-Free reading is the [ML System Design Interview Framework](https://www.tensortonic.com/ml-design/interview-framework) and the lessons on [labels](https://www.tensortonic.com/ml-design/labels), [retrieval and ranking](https://www.tensortonic.com/ml-design/retrieval-ranking) and [monitoring](https://www.tensortonic.com/ml-design/monitoring). [Data Drift Detection](https://www.tensortonic.com/problems/data-drift-detection) practices one monitoring check.
+Free reading is the [ML System Design Interview Framework](https://www.tensortonic.com/ml-design/interview-framework?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) and the lessons on [labels](https://www.tensortonic.com/ml-design/labels?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep), [retrieval and ranking](https://www.tensortonic.com/ml-design/retrieval-ranking?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) and [monitoring](https://www.tensortonic.com/ml-design/monitoring?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep). [Data Drift Detection](https://www.tensortonic.com/problems/data-drift-detection?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) practices one monitoring check.
 
 ## What does the Googleyness and Leadership round ask?
 
@@ -63,7 +63,7 @@ The Googleyness and Leadership round asks for real stories about how you work wi
 2. Tell me about a time you said no to a senior person. How did you say it, and what happened next?
 3. Tell me about a decision where a team target and the interests of users pointed in different directions.
 
-The guide on [how to explain an ML project in an interview](https://www.tensortonic.com/guides/explain-ml-project-in-interview) helps with the level of technical detail.
+The guide on [how to explain an ML project in an interview](https://www.tensortonic.com/guides/explain-ml-project-in-interview?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep) helps with the level of technical detail.
 
 ## How long should you prepare for a Google machine learning engineer interview?
 
@@ -78,4 +78,4 @@ Four weeks at 10 to 15 hours a week is a workable plan for someone who already b
 
 ## Where can you read more?
 
-The full guide is [Google machine learning engineer interview](https://www.tensortonic.com/guides/google-machine-learning-engineer-interview).
+The full guide is [Google machine learning engineer interview](https://www.tensortonic.com/guides/google-machine-learning-engineer-interview?utm_source=github&utm_medium=official&utm_campaign=ai-lab-interview-prep).
